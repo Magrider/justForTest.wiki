@@ -1,3 +1,3 @@
 Welcome to the justForTest wiki! 
 
-[asfsd fsdaf sd f](www.baidu.com)
+<a href="itms-services://?action=download-manifest&url=itms-services://?action=download-manifest&url=http:/oursite.com/myApp.plist" id="text">
